@@ -1,7 +1,8 @@
-## the basics
+## the basics -- need to do first
 * add vision
+* command loop overruns?
 
-## Controls ideas
+## Controls imrovements
 * button to go to slow move mode
 * cycle stop button to interrupt an automated cycle
 * add spare buttons for later use
@@ -10,7 +11,7 @@
 * eject-- run all subsystems in reverse
 * bind a do nothing command to the xbox start button so it doesnt pop up the view
 
-## Auto ideas
+## Auto improvements
 * minimize turning
 * start in position where we can shoot immediately
 * 3 note
