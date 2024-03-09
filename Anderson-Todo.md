@@ -1,19 +1,20 @@
 ## the basics -- need to do first
-* add vision
+* add vision [easy]
   * align to note
   * align to speaker
-* command loop overruns?
-* build correct speaker shape
+* command loop overruns? [hard]
+* build correct speaker shape [mentors]
 
-## Controls imrovements
-* button to go to slow move mode
-* cycle stop button to interrupt an automated cycle
-* add spare buttons for later use
-* intake timing allows shooting with note in wrong place
-* MUST be able to urn subsystems by hand! intake, arm espeically
-* eject-- run all subsystems in reverse must include shooter, transfer, and intake
+## Controls improvements
+* hold button to go to precision/slow move mode [easy]
+* cycle stop button to interrupt an automated cycle [easy]
+* add spare buttons for later use [easy]
+* intake timing allows shooting with note in wrong place [needs testing]
+* MUST be able to urn subsystems by hand! intake, arm espeically [easy]
+* eject-- run all subsystems in reverse must include shooter, transfer, and intake [easy]
 * bind a do nothing command to the xbox start button so it doesnt pop up the view
 * finish getting the lights showing alignment
+
 
 ## Auto improvements
 * before doing more auto, get note detection working
@@ -21,6 +22,11 @@
 * start in position where we can shoot immediately
 * 3 note
 
+# Practice
+* reliable shooting from preset spots
+* practice running over notes at speed
+* actually run a 2:30 match including auto
+* fine-tune intake behavor when running over it going fast
 
 ## Scouting
 * need defense questions
