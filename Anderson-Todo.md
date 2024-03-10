@@ -1,6 +1,6 @@
 ## the basics -- need to do first
 * add vision [easy]
-  * align to note
+  * align to note priority
   * align to speaker
 * command loop overruns? [hard]
 * build correct speaker shape [mentors]
@@ -14,6 +14,7 @@
 * eject-- run all subsystems in reverse must include shooter, transfer, and intake [easy]
 * bind a do nothing command to the xbox start button so it doesnt pop up the view
 * finish getting the lights showing alignment
+* yaw lock when driver not twisting
 
 
 ## Auto improvements
