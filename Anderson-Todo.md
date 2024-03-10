@@ -33,6 +33,12 @@
 * run active defense with the practice robot
 
 ## Scouting
+* need alliance captain task oriented views ( tabs?)
+  * team inspector view: 'what do you think about team x'
+  * defense : need a good defense robot
+  * do not say yes list: overranked teams to say no to
+  * picklist: what teams should i pick that are left
+  * note: all of these need context of teams picked so far
 * need defense questions
    * are you swerve?
    * driver skill
