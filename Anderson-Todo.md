@@ -1,5 +1,7 @@
-## the basics -- need to do first
+## the basics -- prioritize things that affect the driver experience
 * add vision [easy]
+  * vision mounts need re-printing
+  * weigh vision gear to see weight budget. 1 or 2 pis?
   * align to note priority
   * align to speaker
 * command loop overruns? [hard]
