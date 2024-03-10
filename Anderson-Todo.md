@@ -28,6 +28,7 @@
 * practice running over notes at speed
 * actually run a 2:30 match including auto
 * fine-tune intake behavor when running over it going fast
+* run active defense with the practice robot
 
 ## Scouting
 * need defense questions
@@ -37,4 +38,6 @@
    * robot speed
 * enumerated choice for team numbers and match numbers
 
+## other programming
+* get gozer deploy working 
 
