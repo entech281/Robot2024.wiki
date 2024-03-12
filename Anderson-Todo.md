@@ -1,18 +1,19 @@
 ## the basics -- prioritize things that affect the driver experience
 * add vision [easy]
   * vision mounts need re-printing
-  * weigh vision gear to see weight budget. 1 or 2 pis?
+  * weigh vision gear to see weight budget. 
+  * find lighter batteries
   * align to note priority
   * align to speaker
 * command loop overruns? [hard]
-* build correct speaker shape [mentors]
+* build correct speaker shape [mentors] [done]
 
 ## Controls improvements
 * hold button to go to precision/slow move mode [easy]
 * cycle stop button to interrupt an automated cycle [easy]
 * add spare buttons for later use [easy]
 * intake timing allows shooting with note in wrong place [needs testing]
-* MUST be able to urn subsystems by hand! intake, arm espeically [easy]
+* MUST be able to urn subsystems by hand! intake, arm especially [easy]
 * eject-- run all subsystems in reverse must include shooter, transfer, and intake [easy]
 * bind a do nothing command to the xbox start button so it doesnt pop up the view
 * finish getting the lights showing alignment
@@ -29,7 +30,7 @@
 * reliable shooting from preset spots
 * practice running over notes at speed
 * actually run a 2:30 match including auto
-* fine-tune intake behavor when running over it going fast
+* fine-tune intake behavior when running over it going fast
 * run active defense with the practice robot
 
 ## Scouting
@@ -48,4 +49,19 @@
 
 ## other programming
 * get gozer deploy working 
+
+## suggested by students
+* robot one pager
+* battery management
+* playstation 4
+* pit scouting schedule/assignment list
+   * complaints of too long shifts
+* add extra buttons to control panel
+* drive team practice against actual defense
+* more human player practice time for tossing notes
+* lose weight on the robot
+   * spacer shafts to alumninum
+* improve auto
+* fix control issues
+
 
