@@ -1,14 +1,16 @@
 ## the basics -- prioritize things that affect the driver experience
+* align to note priority
 * add vision [easy]
   * vision mounts need re-printing
   * weigh vision gear to see weight budget. 
   * find lighter batteries **[done]**
-  * align to note priority
-  * align to speaker
+
+
 * command loop overruns? [hard] **[done]**
 * build correct speaker shape [mentors] **[done]**
 
 ## Controls improvements
+* align to speaker
 * cycle stop button to interrupt an automated cycle [easy]
 * add spare buttons for later use [easy]
 * intake timing allows shooting with note in wrong place [needs testing]
