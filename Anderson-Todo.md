@@ -9,13 +9,12 @@
 * build correct speaker shape [mentors] **[done]**
 
 ## Controls improvements
-* hold button to go to precision/slow move mode [easy]
 * cycle stop button to interrupt an automated cycle [easy]
 * add spare buttons for later use [easy]
 * intake timing allows shooting with note in wrong place [needs testing]
 * MUST be able to urn subsystems by hand! intake, arm especially [easy]
 * eject-- run all subsystems in reverse must include shooter, transfer, and intake [easy]
-* bind a do nothing command to the xbox start button so it doesnt pop up the view
+* bind a do nothing command to the xbox start button so it doesnt pop up the view **[done]**
 * finish getting the lights showing alignment
 * yaw lock when driver not twisting
 
@@ -53,10 +52,10 @@
 ## suggested by students
 * robot one pager
 * battery management
-* playstation 4
+* playstation 4  **[done]**
 * pit scouting schedule/assignment list
    * complaints of too long shifts
-* add extra buttons to control panel
+* add extra buttons to control panel  
 * drive team practice against actual defense
 * more human player practice time for tossing notes
 * lose weight on the robot
