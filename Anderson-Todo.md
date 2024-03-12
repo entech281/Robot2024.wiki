@@ -2,11 +2,11 @@
 * add vision [easy]
   * vision mounts need re-printing
   * weigh vision gear to see weight budget. 
-  * find lighter batteries
+  * find lighter batteries **[done]**
   * align to note priority
   * align to speaker
-* command loop overruns? [hard]
-* build correct speaker shape [mentors] [done]
+* command loop overruns? [hard] **[done]**
+* build correct speaker shape [mentors] **[done]**
 
 ## Controls improvements
 * hold button to go to precision/slow move mode [easy]
