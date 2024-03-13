@@ -11,7 +11,7 @@ There are a few philosophies we've reached that guide implementations
 # Scenarios
 This is a list of control scenarios that we need to address. Most of these come from Anders 2024, but some come from prior match experience
 
-* **Shaking a loose note**-- even if the robot thinks it doesnt have a note. The movements needed here are spinning and raising/lower thing arm
+* **Shaking a loose note**-- even if the robot thinks it doesnt have a note. The movements needed here are spinning and raising/lower the arm
 
 * **Ejecting a note**-- even if its partially between sensors in the shooter. The proposed functionality was to run the shooter, transfer, and intake all in the reverse direction
 
