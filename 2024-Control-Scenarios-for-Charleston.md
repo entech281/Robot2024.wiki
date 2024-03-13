@@ -17,17 +17,17 @@ This is a list of control scenarios that we need to address. Most of these come 
 
 * **Prevent incomplete intake** The operator is in control of when the intake runs. BUT, the operator should not be in a position such that a decision to stop intaking when a note has already started gets stuck in an intermediate state. Once a note is on its way in, the process has to finish. This happened at least one in a match.
 
-* **Shooting from known good spots**, even when vision is not available. It should be easy to override vision in these cases. Examples: touching speaker, amp, touching podium
+* **Shooting from known good spots**, when vision is not available, but sometimes even when it IS available.  Examples: touching speaker, amp, touching podium. We already know from other reports that vision will probably not be reliable (ironically) pointing directly at the speaker, because those tags are vibrating and such )
 
 * **Shooting speed AND angles change at each preset**.  We learned that speeds need to be different at each spot.
 
-* **Adjusting shooting angles and speeds** other than presets.  This was very important in 2023, when the pre-programmed angles didnt work for one reason or another. Also important to take shots from other places on field when game play dictates.
+* **Adjusting shooting angles and speeds** other than presets and vision.  This was very important in 2023, when the pre-programmed angles didn't work for one reason or another. We may need to shoot from places we do not anticipate. We may find that our angles are slightly off, and a nudge will allow us to score.  Nudges saved our bacon in 2023 when for various reasons, the preset arm angles didnt work.
 
 * **Spare Operator Panel buttons**. At anderson we found we wanted buttons, but didnt have a way to add them
 
 * **Yaw lock when operator is not twisting, and when not aligning**.  This was raised in practice before Anderson, but is not implemented.  The hold yaw filter is something we've usually had in prior years
 
-* **Driver activated aligning to note and target** The driver always knows things the robot doesnt.  It should always be possible for the driver to turn off auto-anything
+* **Driver activated(overrrid) aligning to note and target** The driver always knows things the robot doesnt.  It should always be possible for the driver to turn off auto-anything
 
-* **Resetting climb should be easier** There were cases where doing it was difficult
+* **Resetting climb should be easier** There were cases where doing it was difficult (i dont know the details here)
 
