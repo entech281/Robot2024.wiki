@@ -50,6 +50,18 @@
 
 ## other programming
 * get gozer deploy working 
+* remove all extraneous Windows 11 software from driver station (from https://www.reddit.com/r/sysadmin/comments/twuvd4/windows_11_bloat_cleanup_xbox/)
+`Get-AppxPackage WindowsFeedbackHub | Remove-AppxPackage`
+`Get-AppxPackage YourPhone | Remove-AppxPackage`
+`Get-AppxPackage MicrosoftSolitaireCollection | Remove-AppxPackage`
+`Get-AppxPackage BingWeather | Remove-AppxPackage`
+`Get-AppxPackage ZuneMusic | Remove-AppxPackage`
+`Get-AppxPackage ZuneVideo | Remove-AppxPackage`
+`Get-AppxPackage Todos | Remove-AppxPackage`
+`Get-AppxPackage MicrosoftTeams | Remove-AppxPackage`
+`Get-AppxPackage BingNews | Remove-AppxPackage`
+`Get-AppxPackage Xbox | Remove-AppxPackage`
+`get-appxpackage GamingApp | remove-appxpackage`
 
 ## suggested by students
 * robot one pager
