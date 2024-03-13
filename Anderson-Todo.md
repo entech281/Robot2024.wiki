@@ -50,7 +50,7 @@
 
 ## other programming
 * get gozer deploy working 
-* remove all extraneous Windows 11 software from driver station (from https://www.reddit.com/r/sysadmin/comments/twuvd4/windows_11_bloat_cleanup_xbox/)
+* remove all extraneous Windows 11 software from driver station (from https://www.reddit.com/r/sysadmin/comments/twuvd4/windows_11_bloat_cleanup_xbox/) **[done]**
 > * Get-AppxPackage WindowsFeedbackHub | Remove-AppxPackage
 > * Get-AppxPackage YourPhone | Remove-AppxPackage
 > * Get-AppxPackage MicrosoftSolitaireCollection | Remove-AppxPackage
