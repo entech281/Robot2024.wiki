@@ -8,7 +8,7 @@ There are a few philosophies we've reached that guide implementations
 3. Automate as much as possible, but
 4. Things will go wrong, and we should be prepared
 
-# Scenarios
+# Specific Control Scenarios
 This is a list of control scenarios that we need to address. Most of these come from Anders 2024, but some come from prior match experience
 
 * **Shaking a loose note**-- even if the robot thinks it doesnt have a note. The movements needed here are spinning and raising/lower the arm
