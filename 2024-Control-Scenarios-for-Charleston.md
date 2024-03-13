@@ -1,4 +1,4 @@
-# Cpntrols scenarios for Charleston 2024
+# Controls scenarios for Charleston 2024
 This document does not list HOW or WHAT controls we need, but lists scenarios we need to handle one way or another
 
 # Philosophies
