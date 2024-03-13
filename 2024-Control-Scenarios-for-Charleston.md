@@ -19,6 +19,8 @@ This is a list of control scenarios that we need to address. Most of these come 
 
 * **Shooting from known good spots**, when vision is not available, but sometimes even when it IS available.  Examples: touching speaker, amp, touching podium. We already know from other reports that vision will probably not be reliable (ironically) pointing directly at the speaker, because those tags are vibrating and such )
 
+* **Spin up shooter earlier** The original vision was to always lower the pivot, and raise it only when time to shoot. In competition,  it was mentioned that it would be nice if it was possible to spin up the shooter earlier. This is in part because it turns out that the shooter spin-up time is actually the limiting factor on time to shoot.  I'm not sure if we have considered it, but spinning up the shooter while the arm is still down would make sense.
+
 * **Shooting speed AND angles change at each preset**.  We learned that speeds need to be different at each spot.
 
 * **Adjusting shooting angles and speeds** other than presets and vision.  This was very important in 2023, when the pre-programmed angles didn't work for one reason or another. We may need to shoot from places we do not anticipate. We may find that our angles are slightly off, and a nudge will allow us to score.  Nudges saved our bacon in 2023 when for various reasons, the preset arm angles didnt work.
