@@ -23,5 +23,11 @@ This is a list of control scenarios that we need to address. Most of these come 
 
 * **Adjusting shooting angles and speeds** other than presets.  This was very important in 2023, when the pre-programmed angles didnt work for one reason or another. Also important to take shots from other places on field when game play dictates.
 
+* **Spare Operator Panel buttons**. At anderson we found we wanted buttons, but didnt have a way to add them
+
+* **Yaw lock when operator is not twisting, and when not aligning**.  This was raised in practice before Anderson, but is not implemented.  The hold yaw filter is something we've usually had in prior years
+
+* **Driver activated aligning to note and target** The driver always knows things the robot doesnt.  It should always be possible for the driver to turn off auto-anything
+
 * **Resetting climb should be easier** There were cases where doing it was difficult
 
