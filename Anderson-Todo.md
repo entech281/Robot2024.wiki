@@ -1,7 +1,7 @@
 ## the basics -- prioritize things that affect the driver experience
 * align to note priority
 * add vision [easy]
-  * vision mounts need re-printing
+  * vision mounts need re-printing **[done]**
   * weigh vision gear to see weight budget. 
   * find lighter batteries **[done]**
 
@@ -14,8 +14,8 @@
 * cycle stop button to interrupt an automated cycle [easy]
 * add spare buttons for later use [easy]
 * intake timing allows shooting with note in wrong place [needs testing]
-* MUST be able to urn subsystems by hand! intake, arm especially [easy]
-* eject-- run all subsystems in reverse must include shooter, transfer, and intake [easy]
+* MUST be able to turn subsystems by hand! intake, arm especially [easy]
+* eject-- run all subsystems in reverse must include shooter, transfer, and intake **[done]**
 * bind a do nothing command to the xbox start button so it doesnt pop up the view **[done]**
 * finish getting the lights showing alignment
 * yaw lock when driver not twisting
@@ -76,5 +76,3 @@
    * spacer shafts to alumninum
 * improve auto
 * fix control issues
-
-
