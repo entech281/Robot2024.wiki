@@ -1,4 +1,4 @@
-# Basics -- prioritize things that affect the driver experience
+# Basics -- priority to the driver experience
 * align to note priority
 * add vision [easy]
   * ~~vision mounts need re-printing~~ **[done]**
@@ -9,7 +9,7 @@
 * ~~command loop overruns? [hard]~~ **[done]**
 * ~~build correct speaker shape [mentors]~~ **[done]**
 
-# Controls improvements
+# Controls Improvements
 * align to speaker
 * cycle stop button to interrupt an automated cycle [easy]
 * add spare buttons for later use [easy]
@@ -21,7 +21,7 @@
 * yaw lock when driver not twisting
 
 
-# Auto improvements
+# Auto Improvements
 * before doing more auto, get note detection working
 * minimize turning
 * start in position where we can shoot immediately
