@@ -1,13 +1,13 @@
 ## the basics -- prioritize things that affect the driver experience
 * align to note priority
 * add vision [easy]
-  * vision mounts need re-printing **[done]**
+  * ~~vision mounts need re-printing~~ **[done]**
   * weigh vision gear to see weight budget. 
-  * find lighter batteries **[done]**
+  * ~~find lighter batteries~~ **[done]**
 
 
-* command loop overruns? [hard] **[done]**
-* build correct speaker shape [mentors] **[done]**
+* ~~command loop overruns? [hard]~~ **[done]**
+* ~~build correct speaker shape [mentors]~~ **[done]**
 
 ## Controls improvements
 * align to speaker
@@ -15,8 +15,8 @@
 * add spare buttons for later use [easy]
 * intake timing allows shooting with note in wrong place [needs testing]
 * MUST be able to turn subsystems by hand! intake, arm especially [easy]
-* eject-- run all subsystems in reverse must include shooter, transfer, and intake **[done]**
-* bind a do nothing command to the xbox start button so it doesnt pop up the view **[done]**
+* ~~eject-- run all subsystems in reverse must include shooter, transfer, and intake~~ **[done]**
+* ~~bind a do nothing command to the xbox start button so it doesnt pop up the view~~ **[done]**
 * finish getting the lights showing alignment
 * yaw lock when driver not twisting
 
@@ -50,7 +50,7 @@
 
 ## other programming
 * get gozer deploy working 
-* remove all extraneous Windows 11 software from driver station (from https://www.reddit.com/r/sysadmin/comments/twuvd4/windows_11_bloat_cleanup_xbox/) **[done]**
+* ~~remove all extraneous Windows 11 software from driver station (from https://www.reddit.com/r/sysadmin/comments/twuvd4/windows_11_bloat_cleanup_xbox/)~~ **[done]**
 > * Get-AppxPackage WindowsFeedbackHub | Remove-AppxPackage
 > * Get-AppxPackage YourPhone | Remove-AppxPackage
 > * Get-AppxPackage MicrosoftSolitaireCollection | Remove-AppxPackage
@@ -66,7 +66,7 @@
 ## suggested by students
 * robot one pager
 * battery management
-* playstation 4  **[done]**
+* ~~playstation 4~~  **[done]**
 * pit scouting schedule/assignment list
    * complaints of too long shifts
 * add extra buttons to control panel  
