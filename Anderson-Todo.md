@@ -1,4 +1,4 @@
-## the basics -- prioritize things that affect the driver experience
+# Basics -- prioritize things that affect the driver experience
 * align to note priority
 * add vision [easy]
   * ~~vision mounts need re-printing~~ **[done]**
@@ -9,7 +9,7 @@
 * ~~command loop overruns? [hard]~~ **[done]**
 * ~~build correct speaker shape [mentors]~~ **[done]**
 
-## Controls improvements
+# Controls improvements
 * align to speaker
 * cycle stop button to interrupt an automated cycle [easy]
 * add spare buttons for later use [easy]
@@ -21,7 +21,7 @@
 * yaw lock when driver not twisting
 
 
-## Auto improvements
+# Auto improvements
 * before doing more auto, get note detection working
 * minimize turning
 * start in position where we can shoot immediately
@@ -34,7 +34,7 @@
 * fine-tune intake behavior when running over it going fast
 * run active defense with the practice robot
 
-## Scouting
+# Scouting
 * need alliance captain task oriented views ( tabs?)
   * team inspector view: 'what do you think about team x'
   * defense : need a good defense robot
@@ -48,7 +48,7 @@
    * robot speed
 * enumerated choice for team numbers and match numbers
 
-## other programming
+# Other Programming
 * get gozer deploy working 
 * ~~remove all extraneous Windows 11 software from driver station (from https://www.reddit.com/r/sysadmin/comments/twuvd4/windows_11_bloat_cleanup_xbox/)~~ **[done]**
 > * Get-AppxPackage WindowsFeedbackHub | Remove-AppxPackage
@@ -63,7 +63,7 @@
 > * Get-AppxPackage Xbox | Remove-AppxPackage
 > * get-appxpackage GamingApp | remove-appxpackage
 
-## suggested by students
+# Student Suggestions
 * robot one pager
 * battery management
 * ~~playstation 4~~  **[done]**
