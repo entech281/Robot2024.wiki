@@ -1,5 +1,5 @@
 # Basics -- priority to the driver experience
-* align to note priority
+* ~~align to note priority~~ **[done]**
 * add vision [easy]
   * ~~vision mounts need re-printing~~ **[done]**
   * weigh vision gear to see weight budget. 
@@ -22,10 +22,10 @@
 
 
 # Auto Improvements
-* before doing more auto, get note detection working
+* ~~before doing more auto, get note detection working~~ **[done]**
 * minimize turning
 * start in position where we can shoot immediately
-* 3 note
+* ~~3 note~~ **[done]**
 
 # Practice
 * reliable shooting from preset spots
