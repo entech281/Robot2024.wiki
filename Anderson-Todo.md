@@ -12,9 +12,9 @@
 # Controls Improvements
 * align to speaker
 * cycle stop button to interrupt an automated cycle [easy]
-* add spare buttons for later use [easy]
+* ~~add spare buttons for later use [easy]~~ **[done]**
 * intake timing allows shooting with note in wrong place [needs testing]
-* MUST be able to turn subsystems by hand! intake, arm especially [easy]
+* ~~MUST be able to turn subsystems by hand! intake, arm especially [easy]~~ **[done]**
 * ~~eject-- run all subsystems in reverse must include shooter, transfer, and intake~~ **[done]**
 * ~~bind a do nothing command to the xbox start button so it doesnt pop up the view~~ **[done]**
 * finish getting the lights showing alignment
