@@ -11,7 +11,9 @@
    * configurable initial delay to avoid note collisions with partners
 * more reliable amp shooting ( our accuracy, about 66% )
    * sensor alignment helpful? 
+* try adding other side camera on existing PI
 * haptic feedback ( rumble) for when we have a note
+
 
 ## Scouting
 * simplify to only amp miss/attempt, touching subwoofer miss/attempt, other miss/attempt
