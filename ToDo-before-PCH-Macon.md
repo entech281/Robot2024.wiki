@@ -5,15 +5,13 @@
 * 100% accurate, fast shot from TOUCHING podium
 * Move faster-- could move as much as 25% faster. FF gain?
 * Shoot faster. Our time to shoot from shooting position: 3-4 sec. Other robots: < 1s
+* consider shoot-on-the move?
 * reliable 3 piece auto
    * shoot first note without moving 
-   * configurable delay to avoid note collision
+   * configurable initial delay to avoid note collisions with partners
 * more reliable amp shooting ( our accuracy, about 66% )
    * sensor alignment helpful? 
 * haptic feedback ( rumble) for when we have a note
-
-## Potential edgy robot
-* shoot on the move
 
 ## Scouting
 * simplify to only amp miss/attempt, touching subwoofer miss/attempt, other miss/attempt
