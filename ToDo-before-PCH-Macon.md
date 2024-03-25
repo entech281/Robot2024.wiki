@@ -12,6 +12,7 @@
 * more reliable amp shooting ( our accuracy, about 66% )
    * sensor alignment helpful? 
 * try adding other side camera on existing PI
+* try shooting on the run?
 * haptic feedback ( rumble) for when we have a note
 * operator camera showing note situation for operator?
 
