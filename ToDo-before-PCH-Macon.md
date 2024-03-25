@@ -4,7 +4,6 @@
 ### Competition bot
 1. slow transfer relative to intake to prevent extending the note? keep the note ROUND
 2. Set podium speed/angle
-3. 
 4. try out active/continuous arm/shooter shooting
 5. why can we not move sideways when touching the wall?
 6. add extra vision camera
