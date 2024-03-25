@@ -1,5 +1,14 @@
 # To do before PCH Macon
 
+## Priorities
+1. Increase robot drive speed
+2. Set podium speed/angle
+3. try out active/continuous arm/shooter shoots
+4. up/down arm profiles + arm speed
+5. add extra vision camera
+
+
+
 ## Robot
 * separate motion profiles for up and down
 * 100% accurate, fast shot from TOUCHING podium
