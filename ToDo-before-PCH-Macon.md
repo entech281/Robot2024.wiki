@@ -3,10 +3,11 @@
 ## Priorities
 1. Increase robot drive speed
 2. Set podium speed/angle
-3. try out active/continuous arm/shooter shoots
+3. try out active/continuous arm/shooter shooting
 4. up/down arm profiles + arm speed
 5. add extra vision camera
-
+6. 3 piece auto with shot from initial position
+7. why can we not move sideways when touching the wall?
 
 
 ## Robot
