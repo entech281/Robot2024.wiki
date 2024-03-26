@@ -5,7 +5,7 @@
 1. slow transfer relative to intake to prevent extending the note? keep the note ROUND
 2. Set podium speed/angle
 4. try out active/continuous arm/shooter shooting
-6. add extra vision camera ( if doing #1 above)
+6. add extra vision camera ( if doing #1 above) ( angle them up a bit?)
 7. up/down arm profiles + arm speed
 
 
