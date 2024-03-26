@@ -12,14 +12,15 @@
 
 
 ### Practice bot
-1. Increase robot drive speed
+1. ~Increase robot drive speed~ **[DONE]**
 5. why can we not move sideways when touching the wall?
 8. 3 piece auto with shot from initial position
 
 ## Robot
 * separate motion profiles for up and down
 * 100% accurate, fast shot from TOUCHING podium
-* Move faster-- could move as much as 25% faster. FF gain?
+* Move faster-- could move as much as 25% faster 
+* Verify that robot gets stuck when pressed against wall and fix
 * Shoot faster. Our time to shoot from shooting position: 3-4 sec. Other robots: < 1s
 * consider shoot-on-the move?
 * reliable 3 piece auto
