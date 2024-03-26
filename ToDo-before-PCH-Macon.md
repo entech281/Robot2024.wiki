@@ -5,14 +5,14 @@
 1. slow transfer relative to intake to prevent extending the note? keep the note ROUND
 2. Set podium speed/angle
 4. try out active/continuous arm/shooter shooting
-
 6. add extra vision camera
 7. up/down arm profiles + arm speed
-8. 3 piece auto with shot from initial position
+
 
 ### Practice bot
 1. Increase robot drive speed
 5. why can we not move sideways when touching the wall?
+8. 3 piece auto with shot from initial position
 
 ## Robot
 * separate motion profiles for up and down
