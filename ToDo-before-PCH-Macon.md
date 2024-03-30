@@ -3,6 +3,12 @@
 ## Priorities
 ### Competition bot
 * slow transfer relative to intake to prevent extending the note? keep the note ROUND
+* 100% accurate, fast shot from TOUCHING podium
+* Shoot faster. Our time to shoot from shooting position: 3-4 sec. Other robots: < 1s **[ONGOING]**
+* reliable 3 piece auto
+   * ~shoot first note without moving~ **[DONE]**
+   * configurable initial delay to avoid note collisions with partners
+* operator camera showing note situation for operator?
 * ~Set podium speed/angle~ **[DONE]**
 * ~try out active/continuous arm/shooter shooting~ **[DONE]**
 * ~document shooting control options,~ **[DONE]** 
@@ -11,18 +17,12 @@
 * ~LED lights indicating ready to shoot~ **[CANCEL]**
 * ~Haptic feedback to driver indicating ready to shoot~ **[DONE]**
 * ~separate motion profiles for up and down~ **[DONE]**
-* 100% accurate, fast shot from TOUCHING podium
 * ~Move faster-- could move as much as 25% faster~ **[DONE]** 
 * ~Verify that robot gets stuck when pressed against wall and fix~ **[DONE]**
-* Shoot faster. Our time to shoot from shooting position: 3-4 sec. Other robots: < 1s **[ONGOING]**
 * ~consider shoot-on-the move?~ **[DONE - SLOW DOWN]**
-* reliable 3 piece auto
-   * ~shoot first note without moving~ **[DONE]**
-   * configurable initial delay to avoid note collisions with partners
 * ~more reliable amp shooting ( our accuracy, about 66% )~ **[DONE]**
 * ~try adding other side camera on existing PI~ **[DONE]**
 * ~haptic feedback ( rumble) for when we have a note~ **[DONE]**
-* operator camera showing note situation for operator?
 
 ### Practice bot
 1. ~Increase robot drive speed~ **[DONE]**
