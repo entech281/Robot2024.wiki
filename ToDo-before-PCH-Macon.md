@@ -18,9 +18,9 @@
 8. 3 piece auto with shot from initial position
 
 ## Robot
-* separate motion profiles for up and down
+* ~separate motion profiles for up and down~ **[DONE]**
 * 100% accurate, fast shot from TOUCHING podium
-* Move faster-- could move as much as 25% faster 
+* ~Move faster-- could move as much as 25% faster~ **[DONE]** 
 * Verify that robot gets stuck when pressed against wall and fix
 * Shoot faster. Our time to shoot from shooting position: 3-4 sec. Other robots: < 1s
 * consider shoot-on-the move?
@@ -29,9 +29,8 @@
    * configurable initial delay to avoid note collisions with partners
 * more reliable amp shooting ( our accuracy, about 66% )
    * sensor alignment helpful? 
-* try adding other side camera on existing PI
-* try shooting on the run?
-* haptic feedback ( rumble) for when we have a note
+* ~try adding other side camera on existing PI~ **[DONE]**
+* ~haptic feedback ( rumble) for when we have a note~ **[DONE]**
 * operator camera showing note situation for operator?
 
 
