@@ -5,11 +5,11 @@
 1. slow transfer relative to intake to prevent extending the note? keep the note ROUND
 2. Set podium speed/angle
 4. try out active/continuous arm/shooter shooting
-5. document shooting control options, 
-6. add extra vision camera ( if doing #1 above) ( angle them up a bit?)
-7. up/down arm profiles + arm speed
-8. LED lights indicating ready to shoot
-
+5. ~document shooting control options,~ **[DONE]** 
+6. ~add extra vision camera ( if doing #1 above) ( angle them up a bit?)~ **[DONE]**
+7. ~up/down arm profiles + arm speed~ **[DONE]**
+8. ~LED lights indicating ready to shoot~ **[CANCEL]**
+8. ~Haptic feedback to driver indicating ready to shoot~ **[DONE]**
 
 ### Practice bot
 1. ~Increase robot drive speed~ **[DONE]**
