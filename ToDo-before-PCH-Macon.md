@@ -3,12 +3,13 @@
 ## Priorities
 ### Competition bot
 * slow transfer relative to intake to prevent extending the note? keep the note ROUND
-* 100% accurate, fast shot from TOUCHING podium
 * Shoot faster. Our time to shoot from shooting position: 3-4 sec. Other robots: < 1s **[ONGOING]**
 * reliable 3 piece auto
    * ~shoot first note without moving~ **[DONE]**
    * configurable initial delay to avoid note collisions with partners
-* operator camera showing note situation for operator?
+* replace intake wheels
+* ~100% accurate, fast shot from TOUCHING podium~ **[DONE]**
+* ~operator camera showing note situation for operator?~ **[CANCEL]**
 * ~Set podium speed/angle~ **[DONE]**
 * ~try out active/continuous arm/shooter shooting~ **[DONE]**
 * ~document shooting control options,~ **[DONE]** 
