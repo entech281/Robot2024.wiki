@@ -14,8 +14,7 @@
 ### Practice bot
 1. ~Increase robot drive speed~ **[DONE]**
 5. ~why can we not move sideways when touching the wall?~ **[DONE]**
-6. Verify any link between max speed and slew rate limiting
-8. 3 piece auto with shot from initial position
+6. ~Verify any link between max speed and slew rate limiting~ **[DONE]**
 
 ## Robot
 * ~separate motion profiles for up and down~ **[DONE]**
