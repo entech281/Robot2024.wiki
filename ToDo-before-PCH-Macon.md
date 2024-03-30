@@ -14,8 +14,8 @@
 * ~document shooting control options,~ **[DONE]** 
 * ~add extra vision camera ( if doing #1 above) ( angle them up a bit?)~ **[DONE]**
 * ~up/down arm profiles + arm speed~ **[DONE]**
-* ~LED lights indicating ready to shoot~ **[CANCEL]**
-* ~Haptic feedback to driver indicating ready to shoot~ **[DONE]**
+* ~LED lights indicating ready to shoot~ **[CANCEL - USE RUMBLE]**
+* ~Rumble feedback to driver indicating ready to shoot~ **[DONE]**
 * ~separate motion profiles for up and down~ **[DONE]**
 * ~Move faster-- could move as much as 25% faster~ **[DONE]** 
 * ~Verify that robot gets stuck when pressed against wall and fix~ **[DONE]**
