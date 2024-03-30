@@ -21,7 +21,7 @@
 * ~separate motion profiles for up and down~ **[DONE]**
 * 100% accurate, fast shot from TOUCHING podium
 * ~Move faster-- could move as much as 25% faster~ **[DONE]** 
-* Verify that robot gets stuck when pressed against wall and fix
+* ~Verify that robot gets stuck when pressed against wall and fix~ **[DONE]**
 * Shoot faster. Our time to shoot from shooting position: 3-4 sec. Other robots: < 1s
 * consider shoot-on-the move?
 * reliable 3 piece auto
