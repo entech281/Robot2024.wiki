@@ -14,4 +14,5 @@
 
 # scouting
 * refactor code to merge TBA data much better! 
+* somehow pit scouting timestamps are not changing?
 * scouting assignment and completion tracking page
