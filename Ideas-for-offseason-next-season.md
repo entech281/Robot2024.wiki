@@ -2,6 +2,8 @@
 # Programming
 * user FMS and gozer from beginning of season!
 * vision turret
+* contribute ROI for photonvision
+* clean up / complete entch libs ( move re-usable into there, especially logging )
 * Robot self-reported cycle times, note statistics, time across field
   * use odometry to count field round trips, 
   * auto-record shots (how to know if they went in? )
