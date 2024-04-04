@@ -13,4 +13,5 @@
 
 
 # scouting
+* refactor code to merge TBA data much better! 
 * scouting assignment and completion tracking page
