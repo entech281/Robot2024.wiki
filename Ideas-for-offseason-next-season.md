@@ -13,6 +13,7 @@
 
 
 # scouting
+* print and scan scouting, vs network app?
 * streamlit bug; select box on mobile with large value count randomly doesnt get set
 * move to nicegui? the form submitting debacle!
    * components are bi-directional, via on(event) and run_method(to component)
