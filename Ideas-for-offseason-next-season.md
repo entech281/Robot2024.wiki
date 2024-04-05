@@ -14,6 +14,7 @@
 
 # scouting
 * move to nicegui? the form submitting debacle!
+   * components are bi-directional, via on(event) and run_method(to component)
 * refactor code to merge TBA data much better! 
 * somehow pit scouting timestamps are not changing?
 * scouting assignment and completion tracking page
