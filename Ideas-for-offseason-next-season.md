@@ -17,4 +17,4 @@
 * somehow pit scouting timestamps are not changing?
 * scouting assignment and completion tracking page
 * pull in TBA match predictions ( what endpoint is that? )
-* pull in data from prior matches: https://www.thebluealliance.com/api/v3/team/frc281/event/2024gacmp/matches
+* pull in data from prior matches: https://www.thebluealliance.com/api/v3/team/frc281/event/2024gacmp/matches, but this is aggregated by alliance
