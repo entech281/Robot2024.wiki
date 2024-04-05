@@ -13,6 +13,7 @@
 
 
 # scouting
+* move to nicegui? the form submitting debacle!
 * refactor code to merge TBA data much better! 
 * somehow pit scouting timestamps are not changing?
 * scouting assignment and completion tracking page
