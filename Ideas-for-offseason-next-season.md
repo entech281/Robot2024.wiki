@@ -13,6 +13,7 @@
 
 
 # scouting
+* add fast way to add tags vs comments in scout records. Ie, good defense vs comments 
 * print and scan scouting, vs network app?
 * streamlit bug; select box on mobile with large value count randomly doesnt get set
 * move to nicegui? the form submitting debacle!
