@@ -27,3 +27,4 @@
 * pull in data from prior matches: https://www.thebluealliance.com/api/v3/team/frc281/event/2024gacmp/matches, but this is aggregated by alliance
 * teach everyone how to use tags, so that notes and observations are captures
 * download data for offline mode to use laptop without Internet 
+* show tags counts/key things in alliance selection screen
