@@ -10,6 +10,7 @@
 * All subsystems should report errors (in logs as well as red LEDs) when they see something odd
    * shooter: battery voltage below 11v at any time during the shot
    * navx: no reading
+* when odometry is no longer good or we lose pi, need to signal drivera
 
 
 # scouting
