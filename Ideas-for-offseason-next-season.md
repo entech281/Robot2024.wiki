@@ -14,7 +14,8 @@
 
 
 # scouting
-* add fast way to add tags vs comments in scout records. Ie, good defense vs comments 
+* add fast way to add tags vs comments in scout records. Ie, good defense vs comments.
+* count the number of times a tag is applied, not just which ones. Should count tag botes in match scouting. 
 * print and scan scouting, vs network app?
 * streamlit bug; select box on mobile with large value count randomly doesnt get set
 * move to nicegui? the form submitting debacle!
