@@ -12,6 +12,7 @@
    * navx: no reading
 * when odometry is no longer good or we lose pi, need to signal drivera
 * pc script for competitions, that commits branch, deploys, and makes new branch. That way, each match is played with distinct commit
+* Custom desktop network tables app.
 
 
 # scouting
